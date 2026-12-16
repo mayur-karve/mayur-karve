@@ -113,6 +113,6 @@ Personal and product projects: [Drive](https://github.com/mayur-karve/drive), an
 
 <a href="mailto:mayur123roger@gmail.com"><img src="https://img.shields.io/badge/mayur123roger%40gmail.com-FF4D00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="tel:+918097177984"><img src="https://custom-icon-badges.demolab.com/badge/Call-FF4D00?style=for-the-badge&logo=phone&logoColor=white" alt="Call" /></a> <a href="https://wa.me/918097177984"><img src="https://img.shields.io/badge/WhatsApp-FF4D00?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a> <a href="https://www.linkedin.com/in/mayur-karve-1093342a0"><img src="https://img.shields.io/badge/LinkedIn-FF4D00?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://www.mayurkarve.com"><img src="https://img.shields.io/badge/mayurkarve.com-FF4D00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&reversal=false&color=0:FF5A14,100:FF4D00&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&reversal=false&color=0:FF5A14,100:FF4D00&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=37&desc=Let%27s%20build%20something%20great%20together&descAlign=50&descAlignY=63&descSize=18" width="100%" alt="Thanks for visiting! Let's build something great together" />
 
 </div>
